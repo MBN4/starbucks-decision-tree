@@ -1,0 +1,8 @@
+kagglehub>=0.3
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+joblib
+jupyter
