@@ -1,0 +1,50 @@
+Beverage_category,Beverage,Beverage_prep,Calories,Total Fat (g),Trans Fat (g),Saturated Fat (g),Sodium (mg),Total Carbohydrates (g),Cholesterol (mg),Dietary Fibre (g),Sugars (g),Protein (g),Vitamin A (% DV),Vitamin C (% DV),Calcium (% DV),Iron (% DV),Caffeine (mg),target_encoded
+Frappuccino® Blended Coffee,Coffee,Soymilk,220,1.5,0.2,0.0,0,210,49,0,47,3.0,4,0,10,0.0,95.0,2
+Tazo® Tea Drinks,Tazo® Chai Tea Latte,Soymilk,220,3.5,0.4,0.0,0,90,41,1,37,6.0,8,0,25,10.0,95.0,8
+Tazo® Tea Drinks,Tazo® Tea,Short,0,0.0,0.0,0.0,0,0,0,0,0,0.0,0,0,0,0.0,,8
+Tazo® Tea Drinks,Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Short Nonfat Milk,80,0.1,0.1,0.0,0,45,16,0,16,4.0,6,0,10,0.0,0.0,8
+Frappuccino® Blended Coffee,Mocha (Without Whipped Cream),Whole Milk,390,6.0,3.5,0.1,15,300,80,1,76,6.0,8,0,15,10.0,140.0,2
+Shaken Iced Beverages,Iced Brewed Coffee (With Milk & Classic Syrup),Soymilk,170,1.5,0.2,0.0,0,45,34,0,33,3.0,4,0,10,0.0,170.0,5
+Shaken Iced Beverages,Iced Brewed Coffee (With Classic Syrup),Grande,90,0.1,0.0,0.0,0,5,21,0,21,0.3,0,0,0,0.0,165.0,5
+Shaken Iced Beverages,Iced Brewed Coffee (With Classic Syrup),Tall,60,0.0,0.0,0.0,0,4,15,0,15,0.2,0,0,0,0.0,120.0,5
+Signature Espresso Drinks,Caramel Apple Spice (Without Whipped Cream),Venti,360,0.0,0.0,0.0,0,25,89,0,83,0.0,0,0,0,0.0,0.0,6
+Frappuccino® Blended Coffee,Java Chip (Without Whipped Cream),Whole Milk,460,10.0,7.0,0.2,15,340,90,2,84,7.0,6,0,15,35.0,145.0,2
+Coffee,Brewed Coffee,Grande,5,0.1,0.0,0.0,0,10,0,0,0,1.0,0,0,0,0.0,330.0,1
+Classic Espresso Drinks,Skinny Latte (Any Flavour),Venti Nonfat Milk,160,0.3,0.2,0.0,10,200,24,0,21,15.0,25,0,50,0.0,150.0,0
+Signature Espresso Drinks,Caramel Macchiato,Short Nonfat Milk,100,1.0,0.5,0.0,5,70,17,0,15,6.0,10,0,15,0.0,75.0,6
+Classic Espresso Drinks,Caffè Mocha (Without Whipped Cream),Soymilk,110,3.5,1.0,0.0,0,55,19,2,13,6.0,6,0,15,20.0,85.0,0
+Classic Espresso Drinks,Caffè Mocha (Without Whipped Cream),Grande Nonfat Milk,220,2.5,1.5,0.0,5,125,43,2,34,13.0,20,0,35,25.0,175.0,0
+Classic Espresso Drinks,Caffè Latte,2% Milk,190,7.0,3.5,0.2,30,170,19,0,17,12.0,20,2,40,0.0,150.0,0
+Tazo® Tea Drinks,Tazo® Chai Tea Latte,Tall Nonfat Milk,160,0.2,0.1,0.0,5,80,34,0,32,6.0,10,0,20,2.0,70.0,8
+Tazo® Tea Drinks,Tazo® Chai Tea Latte,2% Milk,120,2.0,1.0,0.1,10,55,22,0,21,4.0,6,0,10,0.0,50.0,8
+Tazo® Tea Drinks,Tazo® Green Tea Latte,2% Milk,450,10.0,5.0,0.3,40,230,72,2,71,17.0,25,20,50,6.0,110.0,8
+Frappuccino® Blended Coffee,Coffee,Whole Milk,180,2.5,1.5,0.1,10,160,36,0,36,3.0,4,0,8,0.0,70.0,2
+Classic Espresso Drinks,Vanilla Latte (Or Other Flavoured Latte),2% Milk,200,5.0,2.5,0.2,20,125,28,0,27,9.0,15,0,30,0.0,75.0,0
+Frappuccino® Blended Coffee,Coffee,Grande Nonfat Milk,220,0.1,0.1,0.0,0,210,51,0,50,4.0,6,0,10,4.0,70.0,2
+Frappuccino® Light Blended Coffee,Coffee,Venti Nonfat Milk,160,0.1,0.1,0.0,5,270,34,0,33,5.0,8,0,15,2.0,120.0,4
+Signature Espresso Drinks,Caramel Macchiato,2% Milk,180,5.0,3.0,0.1,20,115,25,0,23,8.0,15,0,25,0.0,75.0,6
+Signature Espresso Drinks,Hot Chocolate (Without Whipped Cream),Soymilk,130,3.5,1.0,0.0,0,60,23,2,18,6.0,6,0,20,20.0,10.0,6
+Classic Espresso Drinks,Cappuccino,2% Milk,120,4.0,2.0,0.1,15,100,12,0,10,8.0,10,0,25,0.0,150.0,0
+Tazo® Tea Drinks,Tazo® Tea,Grande,0,0.0,0.0,0.0,0,0,0,0,0,0.0,0,0,0,0.0,,8
+Signature Espresso Drinks,Hot Chocolate (Without Whipped Cream),2% Milk,150,4.5,2.5,0.1,15,80,26,1,22,7.0,10,0,20,10.0,10.0,6
+Classic Espresso Drinks,Caffè Mocha (Without Whipped Cream),Soymilk,230,7.0,2.0,0.0,0,105,37,3,26,11.0,10,0,35,40.0,175.0,0
+Signature Espresso Drinks,Caramel Macchiato,Soymilk,200,5.0,1.0,0.0,5,115,29,1,24,9.0,10,0,35,15.0,150.0,6
+Classic Espresso Drinks,Caffè Americano,Grande,15,0.0,0.0,0.0,0,15,3,0,0,1.0,0,0,2,0.0,225.0,0
+Signature Espresso Drinks,White Chocolate Mocha (Without Whipped Cream),2% Milk,200,6.0,3.5,0.1,15,125,31,0,29,7.0,8,2,25,0.0,75.0,6
+Classic Espresso Drinks,Caffè Latte,2% Milk,240,9.0,4.5,0.3,35,220,24,0,22,16.0,25,2,50,0.0,150.0,0
+Frappuccino® Blended Crème,Strawberries & Crème (Without Whipped Cream),Tall Nonfat Milk,170,0.1,0.1,0.0,0,140,39,0,38,3.0,6,6,10,2.0,0.0,3
+Classic Espresso Drinks,Caffè Mocha (Without Whipped Cream),2% Milk,340,11.0,6.0,0.2,30,180,53,2,43,17.0,20,2,45,30.0,180.0,0
+Smoothies,Orange Mango Banana Smoothie,Soymilk,270,1.5,0.4,0.0,5,120,53,6,36,15.0,50,80,10,6.0,0.0,7
+Signature Espresso Drinks,Caramel Macchiato,Soymilk,100,3.0,1.0,0.0,0,60,14,1,11,4.0,6,0,15,8.0,75.0,6
+Frappuccino® Light Blended Coffee,Java Chip,Venti Nonfat Milk,290,5.0,4.0,0.0,5,320,58,2,52,7.0,8,0,15,35.0,165.0,4
+Tazo® Tea Drinks,Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Venti Nonfat Milk,190,0.2,0.1,0.0,5,110,39,0,39,9.0,15,0,30,0.0,0.0,8
+Classic Espresso Drinks,Cappuccino,Soymilk,120,4.5,0.5,0.0,0,110,11,1,7,9.0,10,0,35,15.0,150.0,0
+Frappuccino® Blended Crème,Vanilla Bean (Without Whipped Cream),Grande Nonfat Milk,240,0.1,0.1,0.0,5,230,56,0,55,5.0,8,0,15,0.0,0.0,3
+Frappuccino® Blended Coffee,Mocha (Without Whipped Cream),Whole Milk,290,4.0,2.5,0.1,10,220,61,1,58,4.0,4,0,10,8.0,110.0,2
+Tazo® Tea Drinks,Tazo® Full-Leaf Tea Latte,2% Milk,140,3.0,1.5,0.1,15,75,23,0,23,5.0,8,0,15,0.0,,8
+Frappuccino® Blended Crème,Strawberries & Crème (Without Whipped Cream),Soymilk,320,3.2,0.4,0.0,0,250,67,1,64,5.0,6,8,20,10.0,0.0,3
+Classic Espresso Drinks,Cappuccino,Soymilk,50,1.5,0.2,0.0,0,40,4,0,3,3.0,4,0,10,6.0,75.0,0
+Tazo® Tea Drinks,Tazo® Full-Leaf Tea Latte,2% Milk,230,5.0,2.5,0.2,20,125,38,0,38,9.0,15,0,30,0.0,,8
+Frappuccino® Blended Coffee,Java Chip (Without Whipped Cream),Soymilk,220,4.0,2.5,0.0,0,170,45,1,42,3.0,4,0,10,20.0,75.0,2
+Shaken Iced Beverages,Iced Brewed Coffee (With Milk & Classic Syrup),2% Milk,120,1.5,0.5,0.0,5,35,24,0,24,2.0,4,0,8,0.0,125.0,5
+Smoothies,Orange Mango Banana Smoothie,Grande Nonfat Milk,260,1.0,0.3,0.0,5,120,54,6,37,16.0,50,80,10,30.0,15.0,7

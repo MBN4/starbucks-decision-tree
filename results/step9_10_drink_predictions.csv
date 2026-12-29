@@ -1,0 +1,11 @@
+Record,Drink,Preparation,Calories,Caffeine (mg),Actual Category,Predicted Category,Confidence (%),Correct
+1,Caffè Mocha (Without Whipped Cream),Soymilk,110,85.0,Classic Espresso Drinks,Classic Espresso Drinks,100.0,Yes
+2,Tazo® Full-Leaf Tea Latte,2% Milk,230,,Tazo® Tea Drinks,Signature Espresso Drinks,90.91,No
+3,Iced Brewed Coffee (With Milk & Classic Syrup),2% Milk,120,125.0,Shaken Iced Beverages,Shaken Iced Beverages,100.0,Yes
+4,Cappuccino,Soymilk,50,75.0,Classic Espresso Drinks,Tazo® Tea Drinks,100.0,No
+5,Tazo® Chai Tea Latte,2% Milk,120,50.0,Tazo® Tea Drinks,Tazo® Tea Drinks,100.0,Yes
+6,Hot Chocolate (Without Whipped Cream),2% Milk,150,10.0,Signature Espresso Drinks,Signature Espresso Drinks,100.0,Yes
+7,Tazo® Tea,Grande,0,,Tazo® Tea Drinks,Tazo® Tea Drinks,100.0,Yes
+8,Cappuccino,2% Milk,120,150.0,Classic Espresso Drinks,Classic Espresso Drinks,100.0,Yes
+9,White Chocolate Mocha (Without Whipped Cream),2% Milk,200,75.0,Signature Espresso Drinks,Signature Espresso Drinks,100.0,Yes
+10,Coffee,Whole Milk,180,70.0,Frappuccino® Blended Coffee,Frappuccino® Blended Coffee,66.67,Yes

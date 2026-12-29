@@ -22,9 +22,27 @@ A complete machine-learning assignment notebook that uses a **Decision Tree clas
 | 9 | 10 test drinks predictions | Step 9 — table + visual of 10 test drinks with actual vs predicted labels and confidence |
 | Bonus | Model save/reload + visual workflow | Bonus — Joblib save/reload verification and workflow diagram |
 
-## Results
+## Results (from the executed Colab run)
 
-Results are filled in after the executed Colab run (see `results/` and the executed notebook).
+| Metric | Value |
+|---|---|
+| Dataset rows | 242 drinks |
+| Classes | 9 beverage categories |
+| Training accuracy | 97.02% |
+| Validation accuracy | 80.00% |
+| Testing accuracy | **79.59%** |
+| Testing loss (1 − accuracy) | 0.2041 |
+| 10 test drinks (sample) | 8 / 10 correct |
+| Model save & reload | identical predictions |
+| Model size | 11.76 KB |
+
+The executed notebook (with all plots and outputs) is committed as `starbucks_decision_tree.ipynb`.
+
+![Training/testing accuracy and loss graph](results/step8_accuracy_loss_graph.png)
+
+![Confusion matrix](results/step7_confusion_matrix.png)
+
+![10 test drinks predictions](results/step9_10_drink_predictions.png)
 
 ## How to run
 

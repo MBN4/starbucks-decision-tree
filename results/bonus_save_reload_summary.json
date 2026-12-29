@@ -1,0 +1,7 @@
+{
+  "model_path": "models/starbucks_decision_tree.joblib",
+  "model_size_kb": 11.76,
+  "original_test_accuracy": 0.795918,
+  "reloaded_test_accuracy": 0.795918,
+  "identical_predictions": true
+}
